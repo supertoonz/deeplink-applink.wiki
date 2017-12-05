@@ -1,2 +1,2 @@
 Welcome to the deeplink-applink wiki!
-<a href="scbeasy://notification"> click</a>
+<a href="scbeasy://notification" target="_blank" > click</a>
