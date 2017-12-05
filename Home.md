@@ -1,2 +1,2 @@
 Welcome to the deeplink-applink wiki!
-[go to notification](<a href="scbeasy://notification">scbeasy://notification</a>)
+<a href="scbeasy://notification"> click</a>
