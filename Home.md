@@ -1,3 +1,3 @@
 Welcome 
 
-<a href="scbeasy://notification" target="_blank" > click</a>
+<a href="http://google.com" target="_blank" > click</a>
